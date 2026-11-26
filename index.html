@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#101216" />
+<title>AUTO CONFIGURATOR — German & Japanese Collection</title>
+<style>
+:root{--bg:#0d0f13;--panel:#15181e;--panel2:#1b1f27;--line:#2a2f39;--text:#f4f5f7;--muted:#9da5b2;--soft:#cbd0d8;--gold:#c6a875;--gold2:#e2c99a;--green:#9bc7ad;--shadow:0 24px 70px rgba(0,0,0,.28);--radius:18px;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:-.01em}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit} .app{min-height:100vh;max-width:1600px;margin:auto;padding:0 28px 40px}.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:24px}.brand{display:flex;align-items:center;gap:12px;min-width:205px}.brand-mark{width:37px;height:37px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-size:14px;font-weight:700;letter-spacing:-.08em}.brand-name{font-size:12px;letter-spacing:.22em;font-weight:700}.brand-sub{font-size:9px;color:var(--muted);letter-spacing:.19em;margin-top:4px}.nav{display:flex;align-items:center;gap:7px}.nav button,.icon-btn{border:0;background:transparent;color:var(--muted);padding:11px 14px;border-radius:999px;font-size:12px;transition:.2s}.nav button:hover,.nav button.active{background:var(--panel2);color:var(--text)}.nav button.active{box-shadow:inset 0 0 0 1px var(--line)}.top-actions{display:flex;gap:8px;align-items:center}.icon-btn{border:1px solid var(--line);width:40px;height:40px;padding:0;display:grid;place-items:center;color:var(--soft)}.icon-btn:hover{border-color:var(--gold);color:var(--gold2)}.eyebrow{color:var(--gold2);font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:700}.hero{display:flex;justify-content:space-between;align-items:flex-end;padding:40px 0 26px;gap:24px}.hero h1{font-size:clamp(32px,5vw,58px);line-height:.98;letter-spacing:-.055em;font-weight:500;margin:10px 0 12px}.hero p{color:var(--muted);font-size:13px;line-height:1.6;max-width:610px;margin:0}.hero-side{display:flex;gap:22px;align-items:center;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}.hero-side strong{display:block;font-size:20px;color:var(--text);font-weight:500;letter-spacing:-.04em;margin-bottom:4px}.section-head{display:flex;justify-content:space-between;align-items:center;margin:12px 0 14px}.section-head h2{font-size:17px;letter-spacing:-.03em;font-weight:500;margin:0}.section-head span{color:var(--muted);font-size:11px}.brand-filter{display:flex;gap:8px;flex-wrap:wrap}.filter-btn{border:1px solid var(--line);background:transparent;color:var(--muted);padding:8px 13px;border-radius:999px;font-size:11px}.filter-btn.active,.filter-btn:hover{border-color:var(--gold);color:var(--gold2);background:rgba(198,168,117,.08)}.model-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.model-card{position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#1b1f27,#12151a);border-radius:var(--radius);min-height:216px;cursor:pointer;transition:transform .25s,border-color .25s,box-shadow .25s}.model-card:hover{transform:translateY(-3px);border-color:#77654b;box-shadow:var(--shadow)}.model-card img{width:100%;height:133px;object-fit:cover;display:block;opacity:.9;transition:transform .5s}.model-card:hover img{transform:scale(1.035)}.model-card:after{content:"";position:absolute;inset:0 0 auto;height:133px;background:linear-gradient(0deg,rgba(15,17,22,.8),transparent 70%);pointer-events:none}.model-card-body{padding:13px 15px 14px;display:flex;justify-content:space-between;align-items:flex-end;gap:10px}.model-card h3{margin:0 0 4px;font-weight:500;font-size:14px}.model-card p{margin:0;font-size:10px;color:var(--muted);letter-spacing:.08em}.arrow{color:var(--gold2);font-size:20px}.config-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(330px,.85fr);gap:18px;align-items:start}.visual-column{min-width:0}.vehicle-stage{background:radial-gradient(ellipse at 55% 45%,#303640 0,#1a1f27 43%,#111419 78%);border:1px solid var(--line);border-radius:22px;position:relative;min-height:430px;overflow:hidden;display:flex;align-items:center;justify-content:center}.stage-top{position:absolute;z-index:2;top:18px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:center;gap:12px}.stage-tag{font-size:9px;letter-spacing:.16em;color:#d5d8de;background:rgba(9,11,15,.55);border:1px solid rgba(255,255,255,.12);padding:8px 10px;border-radius:999px;backdrop-filter:blur(8px)}.stage-count{color:#b8c0cb;font-size:10px;letter-spacing:.12em}.stage-image{width:100%;height:430px;object-fit:contain;padding:58px 22px 30px;filter:drop-shadow(0 22px 22px rgba(0,0,0,.28));transition:opacity .25s}.stage-bottom{position:absolute;left:20px;right:20px;bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:15px}.stage-caption{font-size:10px;color:#c4cad3;line-height:1.45;max-width:440px}.view-switch{display:flex;gap:5px;background:rgba(7,9,12,.55);padding:4px;border:1px solid rgba(255,255,255,.1);border-radius:999px}.view-switch button{background:transparent;border:0;color:#aab2bd;padding:8px 12px;font-size:10px;border-radius:999px}.view-switch button.active{background:#f0eee9;color:#15171b}.gallery-note{margin-top:9px;color:var(--muted);font-size:10px;line-height:1.5}.thumb-row{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}.thumb{height:78px;border-radius:12px;border:1px solid var(--line);background:var(--panel);overflow:hidden;position:relative}.thumb img{width:100%;height:100%;object-fit:cover;opacity:.82}.thumb span{position:absolute;bottom:7px;left:9px;font-size:9px;color:white;text-shadow:0 1px 6px #000;letter-spacing:.08em}.side-panel{border:1px solid var(--line);background:var(--panel);border-radius:22px;overflow:hidden;position:sticky;top:16px}.side-head{padding:20px 20px 15px;border-bottom:1px solid var(--line)}.side-head .model-kicker{font-size:9px;color:var(--gold2);letter-spacing:.19em;text-transform:uppercase}.side-head h2{font-size:22px;letter-spacing:-.045em;font-weight:500;margin:8px 0 4px}.side-head p{font-size:11px;color:var(--muted);margin:0}.control-tabs{display:grid;grid-template-columns:repeat(4,1fr);padding:8px;border-bottom:1px solid var(--line);gap:4px}.control-tabs button{background:transparent;border:0;color:var(--muted);border-radius:9px;padding:10px 3px;font-size:10px}.control-tabs button.active{background:var(--panel2);color:var(--gold2)}.control-body{padding:17px 19px 20px;max-height:calc(100vh - 280px);overflow:auto}.control-body::-webkit-scrollbar{width:5px}.control-body::-webkit-scrollbar-thumb{background:#3b414c;border-radius:10px}.field{margin-bottom:21px}.field:last-child{margin-bottom:0}.field-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:11px}.field-head label,.field-title{font-size:12px;color:#eef0f3;font-weight:500}.field-head small{font-size:10px;color:var(--muted)}.swatches{display:flex;gap:9px;flex-wrap:wrap}.swatch{width:31px;height:31px;border-radius:50%;border:2px solid transparent;box-shadow:0 0 0 1px rgba(255,255,255,.12);position:relative}.swatch.active{box-shadow:0 0 0 2px var(--panel),0 0 0 3px var(--gold2)}.swatch:after{content:"";position:absolute;inset:4px;border-radius:50%;border:1px solid rgba(255,255,255,.12)}.choice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.choice{border:1px solid var(--line);background:#191d24;color:var(--soft);padding:10px;border-radius:11px;text-align:left;display:flex;align-items:center;gap:9px;min-height:49px;transition:.2s}.choice:hover,.choice.active{border-color:var(--gold);background:rgba(198,168,117,.08)}.choice strong{font-size:10px;font-weight:500;display:block}.choice small{display:block;font-size:9px;color:var(--muted);margin-top:3px}.wheel-icon{width:26px;height:26px;border:4px solid #aeb5bf;border-radius:50%;position:relative;flex:0 0 auto;box-shadow:inset 0 0 0 2px #454b55}.wheel-icon:before{content:"";position:absolute;width:3px;height:14px;background:#8a929d;left:8px;top:0;transform:rotate(45deg);transform-origin:bottom}.wheel-icon:after{content:"";position:absolute;width:3px;height:14px;background:#8a929d;right:5px;top:0;transform:rotate(-45deg);transform-origin:bottom}.check-list{display:grid;gap:8px}.check-row{display:flex;gap:10px;align-items:center;padding:10px 11px;border:1px solid var(--line);background:#191d24;border-radius:11px;cursor:pointer}.check-row input{accent-color:var(--gold);width:15px;height:15px}.check-row span{font-size:10px;color:#e1e4e9;flex:1}.check-row small{font-size:9px;color:var(--muted)}.select{width:100%;border:1px solid var(--line);background:#191d24;color:var(--text);border-radius:10px;padding:11px;font-size:11px;outline:none}.select:focus{border-color:var(--gold)}.hint{font-size:10px;line-height:1.5;color:var(--muted);padding:10px 11px;background:#11141a;border:1px solid var(--line);border-radius:10px;margin-top:11px}.spec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.spec-tile{background:#191d24;border:1px solid var(--line);padding:11px;border-radius:10px}.spec-tile small{display:block;font-size:9px;color:var(--muted);margin-bottom:5px}.spec-tile strong{font-size:13px;font-weight:500}.summary{margin-top:14px;border:1px solid var(--line);background:#11141a;border-radius:16px;padding:15px}.summary-top{display:flex;justify-content:space-between;align-items:center}.summary-top strong{font-size:12px;font-weight:500}.summary-price{font-size:10px;color:var(--gold2)}.summary-list{display:grid;gap:7px;margin:12px 0}.summary-line{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:var(--muted)}.summary-line b{color:#e7e9ed;font-weight:500;text-align:right}.summary-total{border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--muted)}.summary-total strong{font-size:19px;color:var(--text);font-weight:500}.btn-row{display:flex;gap:8px;margin-top:12px}.btn{border:1px solid var(--line);background:#20252d;color:var(--text);padding:11px 13px;border-radius:10px;font-size:10px;font-weight:600;letter-spacing:.04em;transition:.2s}.btn:hover{border-color:var(--gold);transform:translateY(-1px)}.btn.primary{background:var(--gold);border-color:var(--gold);color:#151515}.btn.primary:hover{background:var(--gold2)}.btn.full{width:100%}.muted{color:var(--muted)}.page{display:none}.page.active{display:block}.catalog-page{padding-bottom:20px}.catalog-grid{margin-bottom:38px}.workspace-head{display:flex;justify-content:space-between;align-items:center;margin:34px 0 14px}.workspace-head h2{font-size:18px;font-weight:500;margin:0}.back-btn{border:0;background:transparent;color:var(--gold2);font-size:11px;padding:8px}.saved-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.saved-card{border:1px solid var(--line);background:var(--panel);border-radius:15px;overflow:hidden}.saved-card img{width:100%;height:125px;object-fit:cover}.saved-card-body{padding:13px}.saved-card h3{font-size:13px;font-weight:500;margin:0 0 5px}.saved-card p{font-size:10px;color:var(--muted);margin:0 0 12px}.saved-actions{display:flex;gap:7px}.saved-actions .btn{flex:1;padding:9px 6px}.empty{padding:45px 20px;border:1px dashed var(--line);border-radius:18px;text-align:center;color:var(--muted);font-size:12px;line-height:1.7}.compare-controls{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0}.compare-controls select{min-width:200px;flex:1}.compare-table-wrap{overflow:auto;border:1px solid var(--line);border-radius:16px}.compare-table{width:100%;border-collapse:collapse;min-width:700px;background:var(--panel)}.compare-table th,.compare-table td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left;font-size:11px}.compare-table th{color:var(--gold2);font-weight:500}.compare-table td:first-child{color:var(--muted);width:160px}.compare-table tr:last-child td{border-bottom:0}.footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 10px;display:flex;justify-content:space-between;gap:20px;color:#727b88;font-size:9px;line-height:1.6}.footer a{color:#aab1bc}.disclaimer{max-width:900px}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:#e8e2d6;color:#111;padding:11px 17px;border-radius:999px;font-size:11px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:30;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}.light{--bg:#f0f1f2;--panel:#fff;--panel2:#f4f4f3;--line:#d8dbe0;--text:#171a1f;--muted:#69717c;--soft:#3d4550;--shadow:0 24px 70px rgba(0,0,0,.10);color-scheme:light}.light .model-card{background:linear-gradient(145deg,#fff,#e9ebee)}.light .stage-caption{color:#343a43}.light .choice,.light .check-row,.light .spec-tile,.light .select{background:#f5f6f7;color:#242a32}.light .summary{background:#f8f8f7}.light .hint{background:#f2f3f4}.light .control-tabs button.active{background:#eceef0}.light .stage-tag{background:rgba(255,255,255,.72);color:#333}.light .view-switch{background:rgba(255,255,255,.72)}.light .view-switch button{color:#454c55}.light .view-switch button.active{background:#171a1f;color:#fff}.light .side-head p{color:var(--muted)}
+@media(max-width:1050px){.config-layout{grid-template-columns:minmax(0,1.25fr) minmax(310px,.9fr)}.model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app{padding:0 18px 30px}.vehicle-stage{min-height:370px}.stage-image{height:370px}}
+@media(max-width:760px){.app{padding:0 13px 25px}.topbar{height:66px}.brand{min-width:unset}.brand-sub{display:none}.brand-name{font-size:10px}.nav{gap:0}.nav button{font-size:10px;padding:9px 8px}.top-actions{gap:4px}.icon-btn{width:34px;height:34px}.hero{padding:28px 0 20px;display:block}.hero-side{margin-top:18px;justify-content:flex-start}.config-layout{display:flex;flex-direction:column}.visual-column,.side-panel{width:100%}.side-panel{position:static}.vehicle-stage{min-height:285px}.stage-image{height:285px;padding:52px 10px 25px}.stage-caption{font-size:9px}.stage-bottom{left:12px;right:12px;bottom:11px}.stage-top{left:12px;right:12px;top:12px}.stage-tag{font-size:8px}.view-switch button{padding:7px 9px;font-size:9px}.control-body{max-height:none}.model-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.model-card{min-height:190px}.model-card img{height:113px}.model-card:after{height:113px}.model-card-body{padding:11px}.model-card h3{font-size:12px}.model-card p{font-size:9px}.saved-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero h1{font-size:38px}.footer{display:block}.footer>div+div{margin-top:8px}}
+@media(max-width:440px){.nav button{padding:8px 6px;font-size:9px}.brand-mark{width:32px;height:32px}.brand{gap:8px}.model-grid{grid-template-columns:1fr}.model-card{min-height:205px}.model-card img{height:130px}.model-card:after{height:130px}.saved-grid{grid-template-columns:1fr}.hero h1{font-size:34px}.hero-side{gap:16px}.thumb-row{gap:6px}.thumb{height:64px}}
+@media print{body{background:#fff;color:#111}.topbar,.hero,.catalog-page,.view-switch,.stage-bottom,.control-tabs,.btn-row,.gallery-note,.footer,.thumb-row,.back-btn{display:none!important}.app{padding:0;max-width:none}.page{display:none!important}#configPage{display:block!important}.config-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:15px}.side-panel,.vehicle-stage,.summary,.spec-tile,.choice,.check-row{background:#fff!important;color:#111!important;border-color:#ccc!important;box-shadow:none!important}.vehicle-stage{min-height:270px}.stage-image{height:270px}.stage-top{display:none}.control-body{max-height:none;overflow:visible}.side-panel{position:static}.control-body .hint{color:#333;background:#f8f8f8}.side-head p,.summary-line,.field-head small{color:#555}.side-head h2,.field-head label,.summary-line b,.summary-top strong{color:#111}.summary-total strong{color:#111}.control-tabs button{display:none}.control-tabs{display:none}.field{break-inside:avoid}.spec-tile strong{color:#111}.summary{break-inside:avoid}}
+
+.wheel-brands{margin:10px 0 12px}.wheel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-height:430px;overflow:auto;padding-right:3px}.wheel-card{display:flex;align-items:center;gap:10px;text-align:left;padding:10px;border:1px solid var(--line);background:var(--panel2);border-radius:12px;color:var(--text);min-width:0}.wheel-card.active{border-color:var(--gold);background:rgba(198,168,117,.09)}.wheel-art{width:46px;height:46px;flex:0 0 46px;border:5px solid #89919b;border-radius:50%;background:radial-gradient(circle,#c6cbd1 0 9%,#343a43 10% 17%,transparent 18%),repeating-conic-gradient(from 0deg,#d7dce1 0deg calc(360deg/var(--spokes)*.18),#4b525c calc(360deg/var(--spokes)*.2) calc(360deg/var(--spokes)*.5),#aeb5bd calc(360deg/var(--spokes)*.52) calc(360deg/var(--spokes)*.7),#323840 calc(360deg/var(--spokes)*.72) calc(360deg/var(--spokes)));box-shadow:inset 0 0 0 2px #303640,0 2px 8px #0006}.wheel-card-copy{display:flex;flex-direction:column;min-width:0;gap:2px}.wheel-card-copy b{font-size:9px;letter-spacing:.12em;color:var(--gold2);text-transform:uppercase}.wheel-card-copy strong{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.wheel-card-copy small{font-size:9px;color:var(--muted)}.range-line{display:flex;align-items:center;gap:14px}.range-line input{width:100%;accent-color:var(--gold)}.range-line strong{min-width:38px;color:var(--gold2);font-size:16px}.range-labels{display:flex;justify-content:space-between;color:var(--muted);font-size:9px}.fitment-selects{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fitment-selects label{display:grid;gap:6px;font-size:10px;color:var(--muted)}.tyre-preview{display:flex;align-items:center;gap:14px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px;margin-top:12px}.tyre-sidewall{width:36px;height:36px;border:8px solid #252a31;border-radius:50%;box-shadow:inset 0 0 0 2px #777}.tyre-preview div{display:flex;flex-direction:column;gap:3px}.tyre-preview b{font-size:13px}.tyre-preview small{font-size:10px;color:var(--muted)}.warning-hint{border-left:2px solid var(--gold);padding-left:10px}
+@media(max-width:760px){.wheel-grid{grid-template-columns:1fr 1fr}.wheel-card{padding:8px}.wheel-art{width:38px;height:38px;flex-basis:38px}}
+
+
+/* AUTO CONFIGURATOR 5.0 — 3D workspace */
+#threeDViewer{position:absolute;inset:0;display:none;background:radial-gradient(ellipse at 50% 42%,#46505e 0,#202630 48%,#0d1015 100%);z-index:1}
+#threeDViewer.active{display:block}
+#threeDCanvas{width:100%;height:100%;display:block;touch-action:none}
+.three-toolbar{position:absolute;z-index:4;top:65px;left:18px;right:18px;display:flex;justify-content:space-between;align-items:center;gap:10px;pointer-events:none}
+.three-toolbar>*{pointer-events:auto}
+.three-status{font-size:10px;color:#e6e8ec;background:rgba(8,10,14,.72);border:1px solid rgba(255,255,255,.13);padding:9px 12px;border-radius:999px;backdrop-filter:blur(12px)}
+.three-actions{display:flex;gap:7px;align-items:center}
+.three-action{border:1px solid rgba(255,255,255,.18);background:rgba(8,10,14,.72);color:#f4f5f7;padding:9px 12px;border-radius:999px;font-size:10px;backdrop-filter:blur(12px)}
+.three-action:hover{border-color:var(--gold);color:var(--gold2)}
+.three-empty{position:absolute;z-index:3;left:50%;top:48%;transform:translate(-50%,-50%);width:min(440px,calc(100% - 36px));padding:22px;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:rgba(9,12,17,.78);backdrop-filter:blur(16px);text-align:center;box-shadow:0 20px 70px rgba(0,0,0,.35)}
+.three-empty h3{font-size:16px;font-weight:500;margin:0 0 8px;color:#fff}
+.three-empty p{font-size:11px;line-height:1.6;color:#b9c1cc;margin:0 0 14px}
+.three-empty .btn{display:inline-flex;align-items:center;justify-content:center}
+.three-empty small{display:block;margin-top:12px;color:#8f99a7;font-size:9px;line-height:1.5}
+#threeDViewer.loaded .three-empty{display:none}
+#stageImage.hidden-by-3d{display:none!important}
+.vehicle-stage.is-3d{min-height:500px}
+.vehicle-stage.is-3d #threeDViewer{min-height:500px}
+.vehicle-stage.is-3d .stage-bottom{z-index:5}
+.model-credit{font-size:9px;color:var(--muted);margin-top:7px;line-height:1.5}
+@media(max-width:760px){
+ .vehicle-stage.is-3d{min-height:350px}
+ .vehicle-stage.is-3d #threeDViewer{min-height:350px}
+ .three-toolbar{top:56px;left:10px;right:10px;align-items:flex-start}
+ .three-status{font-size:8px;padding:8px}
+ .three-action{font-size:9px;padding:8px}
+ .three-empty{padding:16px}
+}
+
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="topbar">
+    <div class="brand"><div class="brand-mark">A/C</div><div><div class="brand-name">AUTO CONFIGURATOR</div><div class="brand-sub">GERMAN COLLECTION</div></div></div>
+    <nav class="nav" aria-label="Главная навигация">
+      <button class="active" data-page="catalogPage">Автомобили</button>
+      <button data-page="savedPage">Мои сборки <span id="savedCount"></span></button>
+      <button data-page="comparePage">Сравнение</button>
+    </nav>
+    <div class="top-actions"><button class="icon-btn" id="themeBtn" title="Сменить тему" aria-label="Сменить тему">◐</button></div>
+  </header>
+
+  <main>
+    <section class="page active" id="catalogPage">
+      <div class="hero">
+        <div><div class="eyebrow">Индивидуальная спецификация · 2026</div><h1>СОЗДАЙ СВОЙ<br>НЕМЕЦКИЙ АВТОМОБИЛЬ.</h1><p>Выберите модель, настройте внешний вид, интерьер и оснащение. Сохраните свою сборку или сравните несколько автомобилей в одной спецификации.</p></div>
+        <div class="hero-side"><div><strong id="modelCount">19</strong>моделей</div><div><strong>04</strong>марки</div><div><strong>01</strong>конфигуратор</div></div>
+      </div>
+      <div class="section-head"><h2>Выберите автомобиль</h2><div class="brand-filter"><button class="filter-btn active" data-filter="Все">Все марки</button><button class="filter-btn" data-filter="Mercedes-Benz">Mercedes-Benz</button><button class="filter-btn" data-filter="BMW">BMW</button><button class="filter-btn" data-filter="Audi">Audi</button><button class="filter-btn" data-filter="Ferrari">Ferrari</button></div></div>
+      <div class="model-grid" id="modelGrid"></div>
+    </section>
+
+    <section class="page" id="configPage">
+      <div class="workspace-head"><div><div class="eyebrow">Ваш конфигуратор</div><h2 id="workspaceTitle">Конфигурация автомобиля</h2></div><button class="back-btn" id="backToCatalog">← Все автомобили</button></div>
+      <div class="config-layout">
+        <div class="visual-column">
+          <div class="vehicle-stage">
+            <div class="stage-top"><span class="stage-tag" id="stageTag">РЕАЛЬНОЕ ФОТО · ВНЕШНИЙ ВИД</span><span class="stage-count" id="stageCount">01 / 01</span></div>
+            <img class="stage-image" id="stageImage" alt="Фотография выбранного автомобиля" />
+            <div id="threeDViewer" aria-label="Интерактивный 3D-конфигуратор Mercedes-Benz W212">
+              <canvas id="threeDCanvas"></canvas>
+              <div class="three-toolbar">
+                <span class="three-status" id="threeStatus">3D WORKSPACE · W212</span>
+                <div class="three-actions">
+                  <button class="three-action" id="reset3D" type="button">Сбросить вид</button>
+                  <button class="three-action" id="upload3D" type="button">Загрузить GLB</button>
+                  <input id="modelFile3D" type="file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" hidden>
+                </div>
+              </div>
+              <div class="three-empty" id="threeEmpty">
+                <div class="eyebrow">LIVE 3D CONFIGURATOR · W212</div>
+                <h3>Подключите 3D-модель Mercedes-Benz W212</h3>
+                <p>Загрузите файл <b>.glb</b> или <b>.gltf</b>. После загрузки можно будет вращать автомобиль и менять распознанные материалы кузова, колёс и салона в реальном времени.</p>
+                <button class="btn primary" type="button" onclick="document.getElementById('modelFile3D').click()">Выбрать 3D-модель</button>
+                <small>Предпочтителен единый файл .GLB (в .gltf текстуры могут быть отдельными файлами). Если 3D-библиотека не загрузилась из CDN, проверьте интернет и обновите страницу. Сам файл модели не включён: его нужно получить отдельно и проверить, что в нём раздельно названы кузов, колёса и элементы интерьера.</small>
+              </div>
+            </div>
+            <div class="stage-bottom"><div class="stage-caption" id="stageCaption">Фотография конкретного поколения автомобиля. Выбранные параметры фиксируются в спецификации.</div><div class="view-switch"><button class="active" data-view="exterior">Экстерьер</button><button data-view="interior">Интерьер</button></div></div>
+          </div>
+          <div class="gallery-note" id="galleryNote">Фото используется как референс реального автомобиля. Для интерактивной смены цвета и дисков поверх кузова требуется отдельная 3D-модель или набор фотографий соответствующей конфигурации.</div>
+          <div class="thumb-row" id="thumbRow"></div>
+          <div class="summary" id="summaryCard">
+            <div class="summary-top"><strong>Ваша спецификация</strong><span class="summary-price" id="summaryPrice">Оценка опций</span></div>
+            <div class="summary-list" id="summaryList"></div>
+            <div class="summary-total"><span>Условная стоимость опций</span><strong id="summaryTotal">€ 0</strong></div>
+            <div class="btn-row"><button class="btn primary full" id="saveBuild">Сохранить сборку</button><button class="btn" id="printBuild">PDF / Печать</button></div>
+            <div class="hint">Стоимость дополнительных опций демонстрационная, не является заводским прайс-листом или оценкой рыночной цены автомобиля.</div>
+          </div>
+        </div>
+        <aside class="side-panel">
+          <div class="side-head"><div class="model-kicker" id="modelKicker">BMW · 3 SERIES</div><h2 id="modelTitle">BMW 330i</h2><p id="modelSubtitle">F30 · Sedan · Reference configuration</p></div>
+          <div class="control-tabs"><button class="active" data-tab="exterior">Экстерьер</button><button data-tab="interior">Интерьер</button><button data-tab="options">Опции</button><button data-tab="tech">Техника</button></div>
+          <div class="control-body" id="controlBody"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="page" id="savedPage">
+      <div class="workspace-head"><div><div class="eyebrow">Ваша коллекция</div><h2>Сохранённые конфигурации</h2></div><button class="back-btn" data-page="catalogPage">← К автомобилям</button></div>
+      <div id="savedGrid" class="saved-grid"></div>
+    </section>
+
+    <section class="page" id="comparePage">
+      <div class="workspace-head"><div><div class="eyebrow">Сравнение характеристик</div><h2>Сравните автомобили</h2></div><button class="back-btn" data-page="catalogPage">← К автомобилям</button></div>
+      <p class="muted" style="font-size:12px;line-height:1.6;max-width:700px">Выберите две или три модели. Значения ниже — типовые ориентиры для распространённых версий; реальные показатели зависят от года, рынка, привода и коробки передач.</p>
+      <div class="compare-controls" id="compareControls"></div>
+      <div class="compare-table-wrap" id="compareTable"></div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="disclaimer">AUTO CONFIGURATOR — независимый демонстрационный проект, не аффилированный с Mercedes-Benz, BMW или Audi. Фотографии используются как визуальные референсы соответствующих поколений; отдельные новые изображения взяты из Wikimedia Commons и пресс-материалов Audi, с лицензиями и условиями исходных площадок. Опции и цены не подтверждают заводскую совместимость или доступность конкретного автомобиля.</div><div>© AUTO CONFIGURATOR · 29 MODELS · 50 WHEEL DESIGNS · CONCEPT BUILD</div></footer>
+</div>
+<div class="toast" id="toast">Сохранено</div>
+<script>
+const models = [
+ {id:'e300',brand:'Mercedes-Benz',family:'E-Class',name:'E300',full:'Mercedes-Benz E300',gen:'W212',body:'Sedan',years:'2009–2016',ext:'https://s1.paultan.org/image/12C1200_051-e1355416932458.jpg',int:'https://www.luxcarschicago.com/imagetag/598/14/l/Used-2015-Mercedes-Benz-E350-4MATIC-AWD-Leather-Panorama-Sunroof-Navigation-Sport-Package-MSRP-65525-1694049870.jpg',engine:'3.0 V6 бензин',volume:'2 996 см³',power:'231 л.с.',torque:'300 Н·м',fuel:'Бензин',trans:'7G-TRONIC',drive:'Задний / 4MATIC*',accel:'около 7,0 с',speed:'около 247 км/ч',cons:'около 8–10 л/100 км',specNote:'Типовая европейская/международная версия; мотор и мощность зависят от рынка и года.'},
+ {id:'e350',brand:'Mercedes-Benz',family:'E-Class',name:'E350',full:'Mercedes-Benz E350',gen:'W212',body:'Sedan',years:'2009–2016',ext:'https://s1.paultan.org/image/12C1200_051-e1355416932458.jpg',int:'https://www.luxcarschicago.com/imagetag/598/14/l/Used-2015-Mercedes-Benz-E350-4MATIC-AWD-Leather-Panorama-Sunroof-Navigation-Sport-Package-MSRP-65525-1694049870.jpg',engine:'3.5 V6 бензин',volume:'3 498 см³',power:'306 л.с.',torque:'370 Н·м',fuel:'Бензин',trans:'7G-TRONIC',drive:'Задний / 4MATIC*',accel:'около 6,3 с',speed:'около 250 км/ч',cons:'около 8–10 л/100 км',specNote:'Данные типичной версии E350 V6; рынок, год и привод меняют характеристики.'},
+ {id:'c300',brand:'Mercedes-Benz',family:'C-Class',name:'C300',full:'Mercedes-Benz C300',gen:'W204',body:'Sedan',years:'2007–2014',ext:'https://image.abccar.com.tw/carimages/images/6a8cdb4ee7fe8d7d7276ce7da459a420.jpg',int:'https://www.vehiclesizes.com/img/116086-mercedes-benz-c-class-luxury-interior-dashboard-steering-wheel-leather-seats.jpg',engine:'3.0 V6 бензин',volume:'2 996 см³',power:'231 л.с.',torque:'300 Н·м',fuel:'Бензин',trans:'7G-TRONIC / 5G-TRONIC*',drive:'Задний / 4MATIC*',accel:'около 7,2 с',speed:'около 250 км/ч',cons:'около 8–10 л/100 км',specNote:'C300 3.0 V6 — типичный вариант для ряда рынков; были различия по году и трансмиссии.'},
+ {id:'330i',brand:'BMW',family:'3 Series',name:'330i',full:'BMW 330i',gen:'F30',body:'Sedan',years:'2015–2019',ext:'https://carsales.pxcrush.net/carsales/cars/private/dpwmfpwog1hrpuny0a6nf33gw.jpg',int:'https://cdn.dealrimages.com/K3/SZ/D2/4OHZS7YMPY45OT.jpg?h=500',engine:'2.0 turbo, B48',volume:'1 998 см³',power:'252 л.с.',torque:'350 Н·м',fuel:'Бензин',trans:'8-ступ. Steptronic',drive:'Задний / xDrive*',accel:'около 5,8 с',speed:'250 км/ч (огранич.)',cons:'около 5,5–6,5 л/100 км',specNote:'Ориентир для поздней F30 330i с B48; рынок и привод влияют на цифры.'},
+ {id:'430i',brand:'BMW',family:'4 Series Gran Coupé',name:'430i Gran Coupe',full:'BMW 430i Gran Coupe',gen:'F36',body:'5-door Gran Coupé',years:'2016–2020',ext:'https://media.fastestlaps.com/bmw-430i-gran-coupe.jpg',int:'https://autofilou.at/app/uploads/2016/10/007-2016-BMW-430i-xDrive-Gran-Coup25C325A9-test-drive-review-estoril-blau-blue-m-fahrbericht-autofilou-1.jpg',engine:'2.0 turbo, B48',volume:'1 998 см³',power:'252 л.с.',torque:'350 Н·м',fuel:'Бензин',trans:'8-ступ. Steptronic',drive:'Задний / xDrive*',accel:'около 5,9 с',speed:'250 км/ч (огранич.)',cons:'около 5,7–6,7 л/100 км',specNote:'Ориентир для 430i с B48; полный привод и рынок влияют на разгон и расход.'},
+ {id:'520d',brand:'BMW',family:'5 Series',name:'520d',full:'BMW 520d',gen:'G30',body:'Sedan',years:'2017–2020',ext:'https://avatars.mds.yandex.net/get-autoru-vos/11398590/cd54f71f0613d66dddcda454e518ad55/1200x900',int:'https://frankfurt.apollo.olxcdn.com/v1/files/xo27hkjdev5j2-RO/image%3Bs%3D1600x1067',engine:'2.0 turbo diesel, B47',volume:'1 995 см³',power:'190 л.с.',torque:'400 Н·м',fuel:'Дизель',trans:'8-ступ. Steptronic',drive:'Задний / xDrive*',accel:'около 7,5 с',speed:'около 235 км/ч',cons:'около 4,5–5,5 л/100 км',specNote:'Типовая дорестайлинговая версия 520d 190 л.с.; BMW указывала 7,5 с до 100 км/ч в одной из спецификаций.'},
+ {id:'530d',brand:'BMW',family:'5 Series',name:'530d',full:'BMW 530d',gen:'G30',body:'Sedan',years:'2017–2020',ext:'https://cache.willhaben.at/mmo/0/974/248/910_1117973344.jpg',int:'https://reedr.ru/wp-content/uploads/2019/08/29860_0424_18_original.jpg',engine:'3.0 turbo diesel, B57',volume:'2 993 см³',power:'265 л.с.',torque:'620 Н·м',fuel:'Дизель',trans:'8-ступ. Steptronic',drive:'Задний / xDrive*',accel:'около 5,7 с',speed:'250 км/ч (огранич.)',cons:'около 5,0–6,0 л/100 км',specNote:'Типовая ранняя G30 530d 265 л.с.; позднее были обновлённые версии с другой мощностью.'},
+ {id:'a3',brand:'Audi',family:'A3 Sportback',name:'35 TFSI Stage 2',full:'Audi A3 Sportback 35 TFSI Stage 2',gen:'8Y',body:'Sportback',years:'2020–н.в.',ext:'https://qesot.com/img_dir/cars/42132-audi-a3-sportback-8y-2020-1.jpeg',int:'https://ireland.apollo.olxcdn.com/v1/files/37emozb9a5h62-OTOMOTOPL/image%3Bs%3D644x461',engine:'1.5 TFSI turbo',volume:'1 498 см³',power:'150 л.с. сток',torque:'250 Н·м сток',fuel:'Бензин',trans:'6-МКПП / 7-S tronic*',drive:'Передний',accel:'зависит от Stage 2',speed:'зависит от прошивки',cons:'зависит от режима',specNote:'Stage 2 — не заводская версия. Фактическая мощность зависит от конкретного тюнера, топлива, железа, температуры и состояния агрегатов; цифры намеренно не выдумываются.'},
+ {id:'a4',brand:'Audi',family:'A4',name:'45 TFSI',full:'Audi A4 45 TFSI',gen:'B9',body:'Sedan',years:'2016–2024',ext:'https://images.carexpert.com.au/resize/3000/-/app/uploads/2020/11/2021-Audi-A4-45-TFSI-quattro-S-line-Sedan-2020-Audi-A4-S-Line-16.jpg',int:'https://ams3.digitaloceanspaces.com/mindpulse-center/_auto_motive_site/articles/7268/original.jpg',engine:'2.0 TFSI turbo',volume:'1 984 см³',power:'245 л.с.',torque:'370 Н·м',fuel:'Бензин',trans:'7-ступ. S tronic',drive:'quattro*',accel:'около 5,8 с',speed:'250 км/ч (огранич.)',cons:'около 6,0–7,5 л/100 км',specNote:'Ориентир для A4 B9 45 TFSI quattro поздних лет; ранние версии и рынки отличаются.'}
+,
+ {id:'e300w213',brand:'Mercedes-Benz',family:'E-Class',name:'E300 / E350',full:'Mercedes-Benz E300 / E350',gen:'W213',body:'Sedan',years:'2016–2023',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/2018%20Mercedes-Benz%20E%20300%20(W%20213)%20sedan%20(2018-10-08)%2001.jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/2019%20Mercedes-Benz%20E%20300%20Exclusive%20Line%20(18).jpg',engine:'2.0 turbo бензин (E300/E350)',volume:'1 991 см³',power:'245–299 л.с.',torque:'370–400 Н·м',fuel:'Бензин / mild-hybrid*',trans:'9G-TRONIC',drive:'Задний / 4MATIC*',accel:'около 6,2–5,9 с',speed:'250 км/ч (огранич.)',cons:'около 6,5–8,0 л/100 км',specNote:'Для W213 обозначения E300/E350 зависят от рынка и года: встречаются разные калибровки M274/M264 и mild-hybrid. Диапазон не заменяет точную спецификацию VIN.'},
+ {id:'c300w205',brand:'Mercedes-Benz',family:'C-Class',name:'C300',full:'Mercedes-Benz C300',gen:'W205',body:'Sedan',years:'2014–2021',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/2019%20Mercedes-Benz%20C-Class%20C%20300%20AMG%20Line%20(1).jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/2019%20Mercedes-Benz%20C-Class%20C%20300%20AMG%20Line%20(10).jpg',engine:'2.0 turbo, M274/M264',volume:'1 991 см³',power:'245 л.с.',torque:'370 Н·м',fuel:'Бензин',trans:'7G-TRONIC / 9G-TRONIC*',drive:'Задний / 4MATIC*',accel:'около 6,0 с',speed:'250 км/ч (огранич.)',cons:'около 6,0–7,5 л/100 км',specNote:'Типичный поздний W205 C300 для ряда рынков. Ранние и американские версии могут отличаться мотором, коробкой и мощностью.'},
+ {id:'a5b9',brand:'Audi',family:'A5 Sportback',name:'45 TFSI',full:'Audi A5 Sportback 45 TFSI',gen:'B9',body:'5-door Sportback',years:'2017–2024',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20A5%20Sportback%20B9.jpg',int:'https://uploads.audi.com/system/production/media/83917/images/6d14c092d9853c9e6a063f182c8bad987ddace59/A1911798_web_2880.jpg',engine:'2.0 TFSI turbo',volume:'1 984 см³',power:'245 л.с.',torque:'370 Н·м',fuel:'Бензин',trans:'7-ступ. S tronic',drive:'quattro*',accel:'около 5,6 с',speed:'250 км/ч (огранич.)',cons:'около 6,5–7,8 л/100 км',specNote:'Ориентир для европейской A5 B9 45 TFSI quattro. Фото салона — официальный пресс-материал Audi A5 Sportback; точный год и рынок влияют на оснащение.'},
+ {id:'a6c7',brand:'Audi',family:'A6',name:'3.0 TFSI',full:'Audi A6 3.0 TFSI',gen:'C7',body:'Sedan',years:'2011–2018',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20A6%20C7.jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20A6%20C7%20interior.jpg',engine:'3.0 V6 TFSI компрессор',volume:'2 995 см³',power:'300–333 л.с.',torque:'440 Н·м',fuel:'Бензин',trans:'7-ступ. S tronic / 8-ступ. Tiptronic*',drive:'quattro',accel:'около 5,3–5,5 с',speed:'250 км/ч (огранич.)',cons:'около 8,0–10,0 л/100 км',specNote:'У A6 C7 3.0 TFSI были разные годы и калибровки: ориентир 300–333 л.с. в зависимости от версии и рынка. Не путать с 3.0 TDI.'},
+ {id:'cls350c218',brand:'Mercedes-Benz',family:'CLS',name:'CLS 350',full:'Mercedes-Benz CLS 350',gen:'C218',body:'4-door Coupé',years:'2011–2018',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20CLS%20C218.jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20CLS%20C218%20interior.jpg',engine:'3.5 V6 бензин, M276',volume:'3 498 см³',power:'306 л.с.',torque:'370 Н·м',fuel:'Бензин',trans:'7G-TRONIC PLUS',drive:'Задний / 4MATIC*',accel:'около 6,1 с',speed:'250 км/ч (огранич.)',cons:'около 7,5–9,0 л/100 км',specNote:'Типичный CLS 350 C218 с атмосферным V6 M276. В отдельных рынках и годах были отличия по приводу и настройкам.'},
+ {id:'330eg20',brand:'BMW',family:'3 Series',name:'330e',full:'BMW 330e',gen:'G20',body:'Sedan · Plug-in Hybrid',years:'2019–2024',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/2019%20BMW%20330e%20M%20Sport%20Automatic%202.0%20Front.jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/BMW%20G20%20330e%20M%20Sport%20Black%20Sapphire%20Metallic%20(10).jpg',engine:'2.0 turbo + электромотор',volume:'1 998 см³ + электромотор',power:'252 л.с. системно; до 292 л.с. XtraBoost*',torque:'420 Н·м (системно, тип.)',fuel:'Plug-in Hybrid · бензин/электро',trans:'8-ступ. Steptronic',drive:'Задний',accel:'около 5,8–5,9 с',speed:'230 км/ч',cons:'WLTP зависит от заряда и цикла',specNote:'Для ранней G20 330e системная мощность обычно 252 л.с., кратковременный XtraBoost — до 292 л.с. Данные батареи и электрического пробега зависят от модельного года.'},
+ {id:'430ig22',brand:'BMW',family:'4 Series Coupé',name:'430i Coupe',full:'BMW 430i Coupe',gen:'G22',body:'2-door Coupé',years:'2020–н.в.',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/2020%20BMW%204-Series%20430i%20Coup%C3%A9%20M%20Sport.jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/BMW%204%20Series%20G22%20interior.jpg',engine:'2.0 turbo, B48',volume:'1 998 см³',power:'258 л.с.',torque:'400 Н·м',fuel:'Бензин',trans:'8-ступ. Steptronic',drive:'Задний / xDrive*',accel:'около 5,8 с',speed:'250 км/ч (огранич.)',cons:'около 6,5–7,5 л/100 км',specNote:'Ориентир для европейской BMW 430i G22 B48. Мощность и привод различаются по рынкам и модельным годам.'},
+ {id:'a6c845',brand:'Audi',family:'A6',name:'45 TFSI',full:'Audi A6 45 TFSI',gen:'C8',body:'Sedan',years:'2018–2025',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20A6%20C8%20Sedan.jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20A6%20C8%20interior.jpg',engine:'2.0 TFSI turbo',volume:'1 984 см³',power:'245 л.с.',torque:'370 Н·м',fuel:'Бензин',trans:'7-ступ. S tronic',drive:'Передний / quattro*',accel:'около 6,0–6,8 с',speed:'250 км/ч (огранич.)',cons:'около 6,5–7,8 л/100 км',specNote:'Типичный ранний европейский A6 C8 45 TFSI. Поздние версии, мягкий гибрид и привод меняют цифры.'},
+ {id:'s3sedan8y',brand:'Audi',family:'S3 Sedan',name:'S3 Sedan',full:'Audi S3 Sedan',gen:'8Y',body:'Sedan',years:'2020–н.в.',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/2024%20Audi%20S3%208Y%20Sedan%20DSC%207332.jpg',int:'https://uploads.audi.com/system/production/media/83917/images/6d14c092d9853c9e6a063f182c8bad987ddace59/A1911798_web_2880.jpg',engine:'2.0 TFSI turbo',volume:'1 984 см³',power:'310 л.с. (ранняя версия)',torque:'400 Н·м',fuel:'Бензин',trans:'7-ступ. S tronic',drive:'quattro',accel:'около 4,8 с',speed:'250 км/ч (огранич.)',cons:'около 7,5–8,5 л/100 км',specNote:'Указана ранняя S3 8Y 310 л.с.; обновлённые версии после рестайлинга имеют другие показатели. Фото интерьера — референс родственного семейства Audi, не подтверждение точной комплектации.'},
+ {id:'a7c7',brand:'Audi',family:'A7 Sportback',name:'3.0 TFSI',full:'Audi A7 Sportback 3.0 TFSI',gen:'C7',body:'5-door Sportback',years:'2010–2018',ext:'https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20A7%20C7.jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20A7%20C7%20interior.jpg',engine:'3.0 V6 TFSI компрессор',volume:'2 995 см³',power:'310–333 л.с.',torque:'440 Н·м',fuel:'Бензин',trans:'7-ступ. S tronic',drive:'quattro',accel:'около 5,3 с',speed:'250 км/ч (огранич.)',cons:'около 8,0–10,0 л/100 км',specNote:'Для A7 C7 3.0 TFSI типичны версии 310/333 л.с. в зависимости от года и рынка. Это бензиновый компрессорный V6, не 3.0 TDI.'}
+ ,
+ {id:'q750tdi2025',brand:'Audi',family:'Q7',name:'50 TDI S line',full:'Audi Q7 50 TDI S line',gen:'4M · 2025',body:'SUV · 5/7 мест',years:'2025',ext:'https://resource.digitaldealer.com.au/image/1138215190688a121685d7a800057897_1600_0-c.jpg',int:'https://commons.wikimedia.org/wiki/Special:FilePath/Audi%20Q7%204M%20interior.jpg',engine:'3.0 V6 TDI turbo, MHEV',volume:'2 967 см³',power:'286 л.с. (210 кВт)',torque:'600 Н·м',fuel:'Дизель · mild-hybrid',trans:'8-ступ. tiptronic',drive:'quattro',accel:'6,1 с',speed:'241 км/ч',cons:'около 7,5–8,5 л/100 км WLTP*',specNote:'Европейская спецификация MY2025: 210 кВт (286 PS), 600 Н·м, 2 967 см³, quattro и 8-ступенчатый tiptronic. Точные показатели расхода зависят от колёс, комплектации и цикла измерения.'},
+ {id:'x5f15',brand:'BMW',family:'X5',name:'X5',full:'BMW X5',gen:'F15',body:'SUV',years:'2013–2018',ext:'https://i.auto-bild.de/ir_img/2/2/1/7/6/5/1/BMW_X5_CBO03-f36b9ce31b5e9977.jpg',int:'https://bmw-uzywane.com.pl/assets/photo/upload/cars/23143/vehicle_50d52-scale-1200-0.jpg',engine:'Линейка: 3.0 дизель / 3.0 бензин / 4.4 V8*',volume:'2 993–4 395 см³*',power:'258–450 л.с.*',torque:'560–650 Н·м*',fuel:'Дизель / бензин',trans:'8-ступ. Steptronic',drive:'xDrive (основные версии)',accel:'примерно 5,0–6,9 с*',speed:'230–250 км/ч*',cons:'зависит от двигателя',specNote:'F15 — второе поколение X5 и последнее поколение с индексом F. В линейке были, среди прочего, xDrive30d, xDrive40d, xDrive35i и xDrive50i; цифры указаны диапазоном, а не как характеристики одной комплектации.'},
+ {id:'mlw164',brand:'Mercedes-Benz',family:'M-Class',name:'ML 350',full:'Mercedes-Benz ML 350',gen:'W164',body:'SUV',years:'2005–2011',ext:'https://images.ctfassets.net/uaddx06iwzdz/5pZT5cp68WsxL1vRWrtVs2/39682777f9f9348ce59b2eef4291e767/mercedes-benz-m-class.jpg',int:'https://i.pinimg.com/736x/58/2b/6a/582b6a9be12a4771fa068344a77bd9a6.jpg',engine:'3.5 V6 бензин, M272',volume:'3 498 см³',power:'272 л.с.',torque:'350 Н·м',fuel:'Бензин',trans:'7G-TRONIC',drive:'4MATIC',accel:'около 8,4 с',speed:'около 225 км/ч',cons:'около 10–13 л/100 км',specNote:'Типичная европейская ML 350 W164 с атмосферным V6 M272. Ранние/поздние годы и рынок могут менять оснащение и отдельные показатели.'},
+ {id:'mlw166',brand:'Mercedes-Benz',family:'M-Class',name:'ML 350',full:'Mercedes-Benz ML 350',gen:'W166',body:'SUV',years:'2011–2015',ext:'https://www.cataloge.eu/media/mercedes-benz/37/it/01-mercedes-benz-ML-2011-W166.jpg',int:'https://2img.net/h/thisistheend.free.fr/um/photos/w166pic/W166_ML_2012-05.jpg',engine:'3.5 V6 бензин, M276',volume:'3 498 см³',power:'306 л.с.',torque:'370 Н·м',fuel:'Бензин',trans:'7G-TRONIC PLUS',drive:'4MATIC',accel:'около 7,6 с',speed:'около 235 км/ч',cons:'около 8,5–10,5 л/100 км',specNote:'Типичная ML 350 4MATIC W166 с V6 M276. В отдельных странах и годах встречались дизельные версии и другие калибровки.'},
+ {id:'ferrari-f40',brand:'Ferrari',family:'F40',name:'F40',full:'Ferrari F40',gen:'F40',body:'2-door berlinetta',years:'1987–1992',ext:'https://cdn.rmsothebys.com/8/4/8/7/7/a/84877a7e1ab922b6e1c083382a76976e698b9815.webp',int:'https://hips.hearstapps.com/hmg-prod/images/dw-burnett-f40-3454-64f8857170690.jpg',engine:'2.9 V8 twin-turbo',volume:'2 936 см³',power:'478 л.с. (европейская версия)',torque:'577 Н·м',fuel:'Бензин',trans:'5-ступ. механическая',drive:'Задний',accel:'около 4,1 с',speed:'около 324 км/ч',cons:'не нормировался по современному WLTP',specNote:'Классическая Ferrari F40 с продольно установленным V8 biturbo. Мощность и динамика в источниках могут немного различаться по рынку и методике измерения.'},
+ {id:'r63w251',brand:'Mercedes-Benz',family:'R-Class',name:'R63 AMG',full:'Mercedes-Benz R63 AMG',gen:'W251',body:'AMG performance MPV',years:'2007–2009',ext:'https://images.classic.com/vehicles/13721833f043e4573a14d674e7a59e2a6550427c.jpg?ar=16%3A9&auto=format&fit=crop',int:'https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz%20R-Class%20W251%20interior.jpg',engine:'6.2 V8 атмосферный, M156',volume:'6 208 см³',power:'510 л.с.',torque:'630 Н·м',fuel:'Бензин',trans:'7G-TRONIC AMG SPEEDSHIFT',drive:'4MATIC',accel:'около 5,0 с',speed:'250 км/ч (огранич.)',cons:'около 15–17 л/100 км',specNote:'R63 AMG W251 — редкая высокопроизводительная версия R-Class с атмосферным V8 M156, постоянным полным приводом 4MATIC и 7-ступенчатой автоматической коробкой.'}
+,
+
+ {id:'camry-xv55',brand:'Toyota',family:'Camry',name:'Camry 2.5',full:'Toyota Camry 2.5',gen:'XV55',body:'Sedan',years:'2014–2017',ext:'https://s.auto.drom.ru/i24208/c/photos/fullsize/toyota/camry/toyota_camry_701132.jpg',int:'https://hips.hearstapps.com/autoweek/assets/s3fs-public/2015_Toyota_Camry_044.jpg',engine:'2.5 R4 атмосферный, 2AR-FE',volume:'2 494 см³',power:'181 л.с. (версия РФ)',torque:'231 Н·м',fuel:'Бензин',trans:'6-ступ. автомат',drive:'Передний',accel:'около 9,0 с',speed:'около 210 км/ч',cons:'около 7,8–9,5 л/100 км',specNote:'Ориентир для российской Camry XV55 2.5 с двигателем 2AR-FE. Мощность, расход и оснащение зависят от рынка и комплектации.'},
+ {id:'lexus-lfa',brand:'Lexus',family:'LFA',name:'LFA',full:'Lexus LFA',gen:'LFA',body:'2-door supercar',years:'2010–2012',ext:'https://cdn.dealeraccelerate.com/exclusive/1/122/4528/1920x1440/2012-lexus-lfa',int:'https://www.digitaltrends.com/tachyon/2013/12/2012-Lexus-LFA-driver-door-open.jpg?fit=1500%2C1000',engine:'4.8 V10 атмосферный, 1LR-GUE',volume:'4 805 см³',power:'560 л.с. (стандартная версия)',torque:'480 Н·м',fuel:'Бензин',trans:'6-ступ. ASG',drive:'Задний',accel:'около 3,7 с',speed:'около 325 км/ч',cons:'около 14–16 л/100 км (ориентир)',specNote:'Lexus LFA — атмосферный V10 с углепластиковым кузовом. Nürburgring Package развивает до 570 PS; здесь указана стандартная версия.'},
+ {id:'lexus-gs350',brand:'Lexus',family:'GS',name:'GS 350',full:'Lexus GS 350',gen:'L10',body:'Sedan',years:'2012–2020',ext:'https://image.cache.u-car.com.tw/articleimage_46655.jpg',int:'https://global.toyota/pages/news/images/2015/01/13/2245/rendition/20150113_01_11_W610_H407.jpg',engine:'3.5 V6 атмосферный, 2GR-FSE',volume:'3 456 см³',power:'306 л.с.',torque:'375 Н·м',fuel:'Бензин',trans:'6-ступ. автомат',drive:'Задний / AWD*',accel:'около 5,7 с',speed:'около 230–240 км/ч',cons:'около 9–11 л/100 км',specNote:'Типовой GS 350 поколения L10. На отдельных рынках и годах встречаются отличия по приводу, коробке и калибровке.'},
+ {id:'lexus-isf',brand:'Lexus',family:'IS F',name:'IS F',full:'Lexus IS F',gen:'USE20',body:'Sport sedan',years:'2007–2014',ext:'https://s7.tvp.pl/images2/7/7/8/uid_77824cff0da4459592dd11e2a5959781_width_1990_play_0_pos_0_gs_0_height_0.jpg',int:'https://www.exoticmotorsportsok.com/imagetag/553/11/l/Used-2012-Lexus-LFA-1619162318.jpg',engine:'5.0 V8 атмосферный, 2UR-GSE',volume:'4 969 см³',power:'416 л.с. (US spec)',torque:'503 Н·м',fuel:'Бензин',trans:'8-ступ. Sport Direct-Shift',drive:'Задний, Torsen LSD',accel:'около 4,6 с (0–60 mph)',speed:'около 273 км/ч',cons:'около 13–15 л/100 км',specNote:'Для IS F приведены типичные североамериканские данные: 416 hp и 371 lb-ft. В европейских источниках мощность может округляться иначе.'}
+ ];
+const colors=[['Obsidian Black','#101116'],['Polar White','#e5e7e9'],['Iridium Silver','#9b9fa5'],['Graphite Grey','#42464e'],['Cavansite Blue','#152b48'],['Bordeaux Red','#591d2a'],['Manufaktur Red','#982e32'],['Individual','#806f5b']];
+const wheels = [
+{brand:"BBS",name:"LM",spokes:20,style:"Mesh / классика"},
+{brand:"BBS",name:"CH-R",spokes:10,style:"Y-spoke"},
+{brand:"BBS",name:"FI-R",spokes:10,style:"Forged multi-spoke"},
+{brand:"BBS",name:"CI-R",spokes:10,style:"Y-spoke"},
+{brand:"BBS",name:"SR",spokes:10,style:"Multi-spoke"},
+{brand:"BBS",name:"RI-A",spokes:10,style:"Motorsport"},
+{brand:"BBS",name:"RE-V7",spokes:7,style:"Forged 7-spoke"},
+{brand:"BBS",name:"RS-GT",spokes:20,style:"Mesh 2-piece"},
+{brand:"BBS",name:"Super RS",spokes:20,style:"Classic mesh"},
+{brand:"BBS",name:"XR",spokes:10,style:"Sport multi-spoke"},
+{brand:"Vossen",name:"HF-5",spokes:10,style:"Hybrid forged"},
+{brand:"Vossen",name:"HF-7",spokes:7,style:"Hybrid forged"},
+{brand:"Vossen",name:"VFS-1",spokes:10,style:"Flow formed"},
+{brand:"Vossen",name:"VFS-2",spokes:10,style:"Flow formed"},
+{brand:"Vossen",name:"S17-01",spokes:10,style:"Sport"},
+{brand:"Vossen",name:"CVT",spokes:10,style:"Directional"},
+{brand:"Vossen",name:"LC-3",spokes:10,style:"Luxury multi-spoke"},
+{brand:"Vossen",name:"VPS-1",spokes:10,style:"Precision series"},
+{brand:"WORK",name:"Meister S1 3P",spokes:5,style:"3-piece classic"},
+{brand:"WORK",name:"Emotion T5R",spokes:5,style:"Sport 5-spoke"},
+{brand:"WORK",name:"Emotion ZR10",spokes:10,style:"Sport 10-spoke"},
+{brand:"WORK",name:"Equip 03",spokes:8,style:"Classic mesh"},
+{brand:"RAYS",name:"TE37 Saga",spokes:6,style:"Forged 6-spoke"},
+{brand:"RAYS",name:"CE28N",spokes:10,style:"Forged 10-spoke"},
+{brand:"RAYS",name:"ZE40",spokes:10,style:"Forged 10-spoke"},
+{brand:"RAYS",name:"G025",spokes:10,style:"Forged mesh"},
+{brand:"RAYS",name:"Gram Lights 57DR",spokes:6,style:"6-spoke"},
+{brand:"RAYS",name:"HOMURA 2x7",spokes:14,style:"Luxury multi-spoke"},
+{brand:"ADVAN",name:"GT Beyond",spokes:5,style:"Forged 5-spoke"},
+{brand:"ADVAN",name:"RG-D2",spokes:6,style:"6-spoke"},
+{brand:"Enkei",name:"RPF1",spokes:12,style:"Twin-spoke"},
+{brand:"Enkei",name:"NT03+M",spokes:12,style:"Multi-spoke"},
+{brand:"Enkei",name:"PF07",spokes:7,style:"7-spoke"},
+{brand:"OZ Racing",name:"Ultraleggera",spokes:10,style:"Lightweight"},
+{brand:"OZ Racing",name:"Superturismo LM",spokes:18,style:"Rally multi-spoke"},
+{brand:"HRE",name:"P101",spokes:10,style:"Forged 10-spoke"},
+{brand:"HRE",name:"FF10",spokes:10,style:"FlowForm"},
+{brand:"HRE",name:"P200",spokes:10,style:"Forged multi-spoke"},
+{brand:"Rotiform",name:"LAS-R",spokes:10,style:"Mesh"},
+{brand:"Rotiform",name:"RSE",spokes:10,style:"Split 5-spoke"},
+{brand:"Rotiform",name:"BLQ",spokes:15,style:"Mesh"},
+{brand:"Aodhan",name:"DS07",spokes:7,style:"Deep concave"},
+{brand:"ESR",name:"SR01",spokes:10,style:"Multi-spoke"},
+{brand:"Konig",name:"Hypergram",spokes:12,style:"Flow formed"},
+{brand:"Konig",name:"Ampliform",spokes:10,style:"Mesh"},
+{brand:"Fifteen52",name:"Tarmac",spokes:10,style:"Motorsport"},
+{brand:"ADV.1",name:"ADV005",spokes:10,style:"Forged multi-spoke"},
+{brand:"Forgiato",name:"Drea",spokes:10,style:"Luxury"},
+{brand:"Rotiform",name:"IND-T",spokes:10,style:"Classic mesh"},
+{brand:"Breyton",name:"Race GTS",spokes:10,style:"German sport"}
+];
+const equipment=[
+ {group:'Комфорт',items:[['Подогрев передних сидений',390],['Вентиляция передних сидений',690],['Электропривод сидений с памятью',560],['Панорамная крыша',850],['Двух-/трёхзонный климат-контроль',420]]},
+ {group:'Безопасность',items:[['Адаптивный круиз-контроль',750],['Контроль слепых зон',430],['Камера заднего вида / 360°',390],['Парковочный ассистент',350]]},
+ {group:'Мультимедиа',items:[['Премиальная акустика',590],['Навигация',450],['Apple CarPlay / Android Auto',220],['Цифровая приборная панель',510]]},
+ {group:'Экстерьер',items:[['Тонировка задней полусферы',180],['Чёрный внешний декор',260],['Спортивная тормозная система',780],['Адаптивная LED-оптика',640]]}
+];
+let selected='330i', activePage='catalogPage', activeTab='exterior', activeView='exterior', filter='Все';
+let config={color:0,wheel:0,radius:18,width:225,profile:45,package:false,glass:false,caliper:'Красные',interiorColor:'Чёрный',material:'Кожа',trim:'Алюминий',steering:'Спортивный',seat:'Комфортные',opts:[],basePrice:0};
+let saved=[];let compareIds=['330i','530d'];
+const $=s=>document.querySelector(s);const $$=s=>[...document.querySelectorAll(s)];
+const getModel=id=>models.find(m=>m.id===id);const money=n=>'€ '+Number(n||0).toLocaleString('de-DE');
+function loadSaved(){try{saved=JSON.parse(localStorage.getItem('ac-builds')||'[]').map(s=>{s.config=s.config||{};if(!s.config.radius)s.config.radius=18;if(!s.config.width)s.config.width=225;if(!s.config.profile)s.config.profile=45;if(s.config.wheel===undefined)s.config.wheel=0;return s})}catch(e){saved=[]}}
+function saveSaved(){try{localStorage.setItem('ac-builds',JSON.stringify(saved))}catch(e){toast('Не удалось сохранить в браузере')}}
+function current(){return getModel(selected)}
+function photo(m,view){return view==='interior'?m.int:m.ext}
+function setPage(id){activePage=id;$$('.page').forEach(p=>p.classList.toggle('active',p.id===id));$$('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='savedPage')renderSaved();if(id==='comparePage')renderCompare();window.scrollTo({top:0,behavior:'smooth'})}
+function renderCatalog(){const items=models.filter(m=>filter==='Все'||m.brand===filter);$('#modelGrid').innerHTML=items.map(m=>`<article class="model-card" data-model="${m.id}"><img src="${m.ext}" alt="${m.full} ${m.gen}" loading="lazy"><div class="model-card-body"><div><h3>${m.full}</h3><p>${m.gen} · ${m.body} · ${m.years}</p></div><span class="arrow">↗</span></div></article>`).join('')}
+function selectModel(id){selected=id;config={color:0,wheel:0,radius:18,width:225,profile:45,package:false,glass:false,caliper:'Красные',interiorColor:'Чёрный',material:'Кожа',trim:'Алюминий',steering:'Спортивный',seat:'Комфортные',opts:[],basePrice:0};activeTab='exterior';activeView='exterior';setPage('configPage');renderConfig()}
+function renderConfig(){const m=current();$('#workspaceTitle').textContent=m.full+' · '+m.gen;$('#modelKicker').textContent=m.brand.toUpperCase()+' · '+m.family.toUpperCase();$('#modelTitle').textContent=m.full;$('#modelSubtitle').textContent=m.gen+' · '+m.body+' · '+m.years;renderStage();renderControls();renderSummary()}
+function renderStage(){
+ const m=current(), isW212=(m.id==='e300');
+ const img=$('#stageImage'), viewer=$('#threeDViewer'), stage=$('.vehicle-stage');
+ stage.classList.toggle('is-3d',isW212);
+ viewer.classList.toggle('active',isW212);
+ img.classList.toggle('hidden-by-3d',isW212);
+ if(isW212){
+   $('#stageTag').textContent='LIVE 3D WORKSPACE · MERCEDES-BENZ W212';
+   $('#stageCaption').textContent='Интерактивная 3D-сцена. Загрузите совместимую модель GLB/GLTF, чтобы менять материалы и детали непосредственно на автомобиле.';
+   $('#galleryNote').textContent='3D-режим W212 активен. Для достоверной смены дисков, обвеса и деталей салона исходная модель должна содержать отдельные именованные меши этих элементов.';
+   $('#threeStatus').textContent=activeView==='interior'?'W212 · INTERIOR VIEW':'W212 · EXTERIOR VIEW';
+   if(window.setAC3DView) window.setAC3DView(activeView);
+ }else{
+   img.src=photo(m,activeView);
+   img.alt=activeView==='interior'?`Салон ${m.full} ${m.gen}`:`${m.full} ${m.gen}, фотография-референс`;
+   img.onerror=()=>{img.style.display='none';$('#stageCaption').textContent='Фото этого поколения не загрузилось. Можно заменить ссылку в каталоге моделей.'};
+   img.onload=()=>img.style.display='block';
+   $('#stageTag').textContent=activeView==='interior'?'ФОТО-РЕФЕРЕНС · ИНТЕРЬЕР':'ФОТО-РЕФЕРЕНС · ЭКСТЕРЬЕР';
+   $('#stageCaption').textContent=activeView==='interior'?'Фотография салона соответствующего поколения. Выбранные цвета и материалы сохраняются в спецификации, но не перекрашивают фотографию.':'Фотография автомобиля соответствующего поколения. Для этой модели полноценный 3D-режим пока не подключён.';
+   $('#galleryNote').textContent='Для остальных 28 автомобилей пока сохранён прежний режим фото-референсов и спецификаций. 3D-модели будут подключаться по мере подготовки.';
+ }
+ $$('.view-switch button').forEach(b=>b.classList.toggle('active',b.dataset.view===activeView));
+ $('#thumbRow').innerHTML=`<div class="thumb"><img src="${m.ext}" alt="Экстерьер ${m.gen}" loading="lazy"><span>ЭКСТЕРЬЕР · ${m.gen}</span></div><div class="thumb"><img src="${m.int}" alt="Интерьер ${m.gen}" loading="lazy"><span>ИНТЕРЬЕР</span></div><div class="thumb"><img src="${m.ext}" alt="Референс ${m.gen}" loading="lazy"><span>РЕФЕРЕНС МОДЕЛИ</span></div>`;
+}
+function renderControls(){const body=$('#controlBody');$$('.control-tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===activeTab));if(activeTab==='exterior')body.innerHTML=exteriorControls();if(activeTab==='interior')body.innerHTML=interiorControls();if(activeTab==='options')body.innerHTML=optionsControls();if(activeTab==='tech')body.innerHTML=techControls()}
+
+function wheelLibraryControls(){
+ const brandFilter=config.wheelBrand||'Все';
+ const query=(config.wheelSearch||'').toLowerCase();
+ const shown=wheels.map((w,i)=>({...w,index:i})).filter(w=>(brandFilter==='Все'||w.brand===brandFilter)&&(`${w.brand} ${w.name} ${w.style}`).toLowerCase().includes(query));
+ const profiles=[30,35,40,45,50,55,60,65,70,75];
+ return `<div class="field"><div class="field-head"><label>Коллекция дисков · ${wheels.length} дизайнов</label><small>${wheels[config.wheel].brand} ${wheels[config.wheel].name}</small></div>
+ <input class="select" id="wheelSearch" type="search" placeholder="Поиск бренда или модели диска" value="${config.wheelSearch||''}" style="margin-bottom:10px">
+ <div class="brand-filter wheel-brands">${['Все',...new Set(wheels.map(w=>w.brand))].map(b=>`<button class="filter-btn ${brandFilter===b?'active':''}" data-wheelbrand="${b}">${b}</button>`).join('')}</div>
+ <div class="wheel-grid">${shown.map(w=>`<button class="wheel-card ${config.wheel===w.index?'active':''}" data-wheel="${w.index}">
+ <span class="wheel-art" style="--spokes:${w.spokes}"><i></i></span><span class="wheel-card-copy"><b>${w.brand}</b><strong>${w.name}</strong><small>${w.style}</small></span></button>`).join('')||'<div class="hint">Ничего не найдено.</div>'}</div></div>
+ <div class="field"><div class="field-head"><label>Диаметр диска</label><small>R${config.radius}"</small></div>
+ <div class="range-line"><input type="range" id="wheelRadius" min="14" max="24" step="1" value="${config.radius}"><strong id="radiusValue">R${config.radius}</strong></div>
+ <div class="range-labels"><span>R14</span><span>R24</span></div></div>
+ <div class="field"><div class="field-head"><label>Размерность шины</label><small>${config.width}/${config.profile} R${config.radius}</small></div>
+ <div class="fitment-selects"><label>Ширина, мм<select class="select" id="tyreWidth">${[195,205,215,225,235,245,255,265,275,285,295,305,315].map(n=>`<option ${config.width===n?'selected':''}>${n}</option>`).join('')}</select></label>
+ <label>Профиль, %<select class="select" id="tyreProfile">${profiles.map(n=>`<option ${config.profile===n?'selected':''}>${n}</option>`).join('')}</select></label></div>
+ <div class="tyre-preview"><span class="tyre-sidewall"></span><div><b>${config.width}/${config.profile} R${config.radius}</b><small>Расчётный размер выбранной шины</small></div></div>
+ <div class="hint warning-hint">Важно: R14–R24 — диапазон каталога, а не гарантия установки на любую машину. Перед покупкой нужно проверить PCD, DIA, ширину и вылет (ET), зазор до суппортов, арок и подвески, индексы нагрузки/скорости. На одной модели могут быть разные допустимые размеры спереди и сзади.</div>`;
+}
+
+function exteriorControls(){return `<div class="field"><div class="field-head"><label>Цвет кузова</label><small>${colors[config.color][0]}</small></div><div class="swatches">${colors.map((c,i)=>`<button class="swatch ${config.color===i?'active':''}" data-color="${i}" title="${c[0]}" style="background:${c[1]}"></button>`).join('')}</div></div>${wheelLibraryControls()}<div class="field"><div class="field-head"><label>Пакет оформления</label><small>по поколению</small></div><label class="check-row"><input type="checkbox" id="packageCheck" ${config.package?'checked':''}><span>${current().brand==='Mercedes-Benz'?'AMG Styling / Sport':'M Sport / S line'}</span><small>пакет</small></label></div><div class="field"><div class="field-head"><label>Дополнительные детали</label></div><div class="check-list"><label class="check-row"><input type="checkbox" id="glassCheck" ${config.glass?'checked':''}><span>Тонировка задней полусферы</span></label><label class="check-row"><input type="checkbox" id="blackTrimCheck" ${config.blackTrim?'checked':''}><span>Чёрный внешний декор</span></label></div></div><div class="field"><div class="field-head"><label>Цвет суппортов</label></div><select class="select" id="caliperSelect">${['Красные','Чёрные','Серебристые','Жёлтые'].map(x=>`<option ${config.caliper===x?'selected':''}>${x}</option>`).join('')}</select></div>`}
+function interiorControls(){return `<div class="field"><div class="field-head"><label>Цвет интерьера</label><small>${config.interiorColor}</small></div><div class="choice-grid">${['Чёрный','Бежевый','Коричневый','Светло-серый','Красно-чёрный','Двухцветный'].map(x=>`<button class="choice ${config.interiorColor===x?'active':''}" data-intcolor="${x}"><span class="swatch" style="width:19px;height:19px;background:${({'Чёрный':'#18191b','Бежевый':'#c4b49b','Коричневый':'#75533e','Светло-серый':'#b8babe','Красно-чёрный':'linear-gradient(135deg,#851e2c 50%,#151515 50%)','Двухцветный':'linear-gradient(135deg,#cbbca4 50%,#202226 50%)'})[x]};box-shadow:none"></span><span><strong>${x}</strong></span></button>`).join('')}</div></div><div class="field"><div class="field-head"><label>Материал обивки</label></div><div class="choice-grid">${['Искусственная кожа','Натуральная кожа','Алькантара','Комбинированная'].map(x=>`<button class="choice ${config.material===x?'active':''}" data-material="${x}"><span><strong>${x}</strong></span></button>`).join('')}</div></div><div class="field"><div class="field-head"><label>Декоративные вставки</label></div><select class="select" id="trimSelect">${['Алюминий','Тёмное дерево','Светлое дерево','Карбон','Чёрный глянец'].map(x=>`<option ${config.trim===x?'selected':''}>${x}</option>`).join('')}</select></div><div class="field"><div class="field-head"><label>Рулевое колесо</label></div><select class="select" id="steeringSelect">${['Стандартный','Спортивный','Многофункциональный спортивный'].map(x=>`<option ${config.steering===x?'selected':''}>${x}</option>`).join('')}</select></div><div class="field"><div class="field-head"><label>Тип сидений</label></div><select class="select" id="seatSelect">${['Комфортные','Спортивные','Спортивные с выраженной боковой поддержкой'].map(x=>`<option ${config.seat===x?'selected':''}>${x}</option>`).join('')}</select></div><div class="hint">Параметры интерьера сохраняются в спецификации. Доступность материалов, рулей и сидений зависит от года, рынка и исходной комплектации.</div>`}
+function optionsControls(){return equipment.map(group=>`<div class="field"><div class="field-head"><label>${group.group}</label><small>выберите опции</small></div><div class="check-list">${group.items.map(([label,price])=>`<label class="check-row"><input type="checkbox" data-option="${label}" ${config.opts.includes(label)?'checked':''}><span>${label}</span><small>+${money(price)}</small></label>`).join('')}</div></div>`).join('')+`<div class="hint">Каталог носит демонстрационный характер. Не каждая опция предлагается для каждого модельного года или рынка; проверяйте заводскую спецификацию по VIN.</div>`}
+function techControls(){const m=current();return `<div class="field"><div class="field-head"><label>Технические характеристики</label><small>${m.gen} · ${m.years}</small></div><div class="spec-grid">${[['Двигатель',m.engine],['Объём',m.volume],['Мощность',m.power],['Крутящий момент',m.torque],['Топливо',m.fuel],['Коробка',m.trans],['Привод',m.drive],['0–100 км/ч',m.accel],['Макс. скорость',m.speed],['Расход',m.cons]].map(([a,b])=>`<div class="spec-tile"><small>${a}</small><strong>${b}</strong></div>`).join('')}</div></div><div class="hint">${m.specNote} *Возможны альтернативные варианты в зависимости от рынка, года выпуска и комплектации. Данные справочные, не заменяют VIN-декодирование или руководство производителя.</div>${m.id==='a3'?`<div class="hint"><b style="color:var(--gold2)">Stage 2:</b> тюнинг не является заводской спецификацией. Для расчёта мощности нужны название калибровщика, топливо, список установленного оборудования и замеры на стенде.</div>`:''}`}
+function optionCost(){return config.opts.reduce((sum,name)=>{for(const g of equipment)for(const [label,price] of g.items)if(label===name)sum+=price;return sum},0)+(config.package?650:0)+(config.glass?180:0)+(config.blackTrim?260:0)}
+function renderSummary(){const m=current();const vals=[['Модель',m.full+' '+m.gen],['Кузов',colors[config.color][0]],['Диски',wheels[config.wheel].brand+' '+wheels[config.wheel].name+' · R'+(config.radius||18)],['Шины',(config.width||225)+'/'+(config.profile||45)+' R'+(config.radius||18)],['Пакет',config.package?(m.brand==='Mercedes-Benz'?'AMG Sport':'M Sport / S line'):'Без пакета'],['Салон',config.interiorColor+' · '+config.material],['Отделка',config.trim],['Сиденья',config.seat],['Опции',config.opts.length?config.opts.length+' выбрано':'Не выбраны']];$('#summaryList').innerHTML=vals.map(([a,b])=>`<div class="summary-line"><span>${a}</span><b>${b}</b></div>`).join('');$('#summaryTotal').textContent=money(optionCost());$('#summaryPrice').textContent='DEMO ESTIMATE';$('#savedCount').textContent=saved.length?`(${saved.length})`:''}
+function snapshot(){return {id:Date.now().toString(36),modelId:selected,modelName:current().full+' '+current().gen,config:JSON.parse(JSON.stringify(config)),date:new Date().toLocaleDateString('ru-RU'),cost:optionCost()}}
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(window.__toastTimer);window.__toastTimer=setTimeout(()=>t.classList.remove('show'),2200)}
+function renderSaved(){const box=$('#savedGrid');if(!saved.length){box.innerHTML='<div class="empty" style="grid-column:1/-1">Пока нет сохранённых сборок.<br>Откройте автомобиль, настройте его и нажмите «Сохранить сборку».</div>';return}box.innerHTML=saved.map(s=>{const m=getModel(s.modelId)||models[0];return `<article class="saved-card"><img src="${m.ext}" alt="${m.full}" loading="lazy"><div class="saved-card-body"><h3>${s.modelName}</h3><p>${s.date} · ${s.config.color!==undefined?colors[s.config.color][0]:''} · ${money(s.cost)}</p><div class="saved-actions"><button class="btn primary" data-load="${s.id}">Открыть</button><button class="btn" data-delete="${s.id}">Удалить</button></div></div></article>`}).join('')}
+function renderCompare(){const options=models.map(m=>`<option value="${m.id}">${m.full} ${m.gen}</option>`).join('');$('#compareControls').innerHTML=[0,1,2].map((i)=>`<select class="select compare-select" data-index="${i}"><option value="">— ${i===0?'Первый':'Добавить'} автомобиль —</option>${options}</select>`).join('');$$('.compare-select').forEach((s,i)=>{s.value=compareIds[i]||'';s.addEventListener('change',()=>{compareIds[i]=s.value;renderCompareTable()})});renderCompareTable()}
+function renderCompareTable(){const chosen=compareIds.map(id=>getModel(id)).filter(Boolean);if(!chosen.length){$('#compareTable').innerHTML='<div class="empty">Выберите минимум один автомобиль для сравнения.</div>';return}const rows=[['Поколение','gen'],['Кузов','body'],['Годы','years'],['Двигатель','engine'],['Объём','volume'],['Мощность','power'],['Крутящий момент','torque'],['Топливо','fuel'],['Коробка','trans'],['Привод','drive'],['0–100 км/ч','accel'],['Максимальная скорость','speed'],['Расход','cons']];$('#compareTable').innerHTML=`<table class="compare-table"><thead><tr><th>Характеристика</th>${chosen.map(m=>`<th>${m.full}</th>`).join('')}</tr></thead><tbody>${rows.map(([label,key])=>`<tr><td>${label}</td>${chosen.map(m=>`<td>${m[key]}</td>`).join('')}</tr>`).join('')}</tbody></table><div class="hint" style="margin:12px">Значения типовые и справочные. Для корректного сравнения нужно выбрать точный год, рынок, привод и комплектацию.</div>`}
+// Delegated interactions
+$('#modelGrid').addEventListener('click',e=>{const card=e.target.closest('[data-model]');if(card)selectModel(card.dataset.model)});
+$$('.filter-btn').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;$$('.filter-btn').forEach(x=>x.classList.toggle('active',x===b));renderCatalog()}));
+$$('.nav button').forEach(b=>b.addEventListener('click',()=>setPage(b.dataset.page)));
+$$('[data-page="catalogPage"]').forEach(b=>b.addEventListener('click',()=>setPage('catalogPage')));
+$('#backToCatalog').addEventListener('click',()=>setPage('catalogPage'));
+$('#themeBtn').addEventListener('click',()=>{$('#app').classList.toggle('light');document.body.classList.toggle('light');document.documentElement.style.colorScheme=document.body.classList.contains('light')?'light':'dark'});
+$$('.control-tabs button').forEach(b=>b.addEventListener('click',()=>{activeTab=b.dataset.tab;renderControls()}));
+$$('.view-switch button').forEach(b=>b.addEventListener('click',()=>{activeView=b.dataset.view;renderStage()}));
+$('#controlBody').addEventListener('input',e=>{if(e.target.id==='wheelSearch'){config.wheelSearch=e.target.value;const pos=e.target.selectionStart;renderControls();const q=$('#wheelSearch');q.focus();q.setSelectionRange(pos,pos)}});
+$('#controlBody').addEventListener('click',e=>{const c=e.target.closest('[data-color]');if(c){config.color=Number(c.dataset.color);renderControls();renderSummary();return}const wb=e.target.closest('[data-wheelbrand]');if(wb){config.wheelBrand=wb.dataset.wheelbrand;renderControls();return}const w=e.target.closest('[data-wheel]');if(w){config.wheel=Number(w.dataset.wheel);renderControls();renderSummary();return}const ic=e.target.closest('[data-intcolor]');if(ic){config.interiorColor=ic.dataset.intcolor;renderControls();renderSummary();return}const mat=e.target.closest('[data-material]');if(mat){config.material=mat.dataset.material;renderControls();renderSummary();return}});
+$('#controlBody').addEventListener('change',e=>{const t=e.target;if(t.id==='wheelRadius'){config.radius=Number(t.value);renderControls();renderSummary();return}if(t.id==='tyreWidth')config.width=Number(t.value);if(t.id==='tyreProfile')config.profile=Number(t.value);if(t.id==='packageCheck')config.package=t.checked;if(t.id==='glassCheck')config.glass=t.checked;if(t.id==='blackTrimCheck')config.blackTrim=t.checked;if(t.id==='caliperSelect')config.caliper=t.value;if(t.id==='trimSelect')config.trim=t.value;if(t.id==='steeringSelect')config.steering=t.value;if(t.id==='seatSelect')config.seat=t.value;if(t.dataset.option){const name=t.dataset.option;if(t.checked&&!config.opts.includes(name))config.opts.push(name);if(!t.checked)config.opts=config.opts.filter(x=>x!==name)}renderSummary()});
+$('#saveBuild').addEventListener('click',()=>{const s=snapshot();saved.unshift(s);saveSaved();renderSummary();toast('Конфигурация сохранена')});
+$('#printBuild').addEventListener('click',()=>window.print());
+$('#savedGrid').addEventListener('click',e=>{const load=e.target.closest('[data-load]');const del=e.target.closest('[data-delete]');if(load){const s=saved.find(x=>x.id===load.dataset.load);if(s){selected=s.modelId;config=JSON.parse(JSON.stringify(s.config));activeTab='exterior';activeView='exterior';setPage('configPage');renderConfig()}}if(del){saved=saved.filter(x=>x.id!==del.dataset.delete);saveSaved();renderSaved();renderSummary()}});
+loadSaved();$('#modelCount').textContent=String(models.length).padStart(2,'0');renderCatalog();renderSummary();
+window.getAC3DConfig=()=>({selected,activeView,config});
+</script>
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js"}}
+</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.161.0/build/three.module.js';
+import { OrbitControls } from 'https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/controls/OrbitControls.js';
+import { GLTFLoader } from 'https://cdn.jsdelivr.net/npm/three@0.161.0/examples/jsm/loaders/GLTFLoader.js';
+
+const canvas=document.getElementById('threeDCanvas');
+const viewer=document.getElementById('threeDViewer');
+const statusEl=document.getElementById('threeStatus');
+let renderer,scene,camera,controls,root=null,materials=[],parts={paint:[],wheel:[],interior:[],glass:[]},currentView='exterior';
+const paintPalette=['#101116','#e5e7e9','#9b9fa5','#42464e','#152b48','#591d2a','#982e32','#806f5b'];
+const interiorPalette={'Чёрный':'#171819','Бежевый':'#c7b89e','Коричневый':'#76533d','Светло-серый':'#b8b9ba','Красно-чёрный':'#76242b','Двухцветный':'#b9a88e'};
+function setStatus(s){if(statusEl)statusEl.textContent=s}
+function init(){
+ try{
+  renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});
+  renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));
+  renderer.setSize(viewer.clientWidth,viewer.clientHeight,false);
+  renderer.outputColorSpace=THREE.SRGBColorSpace;
+  renderer.toneMapping=THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure=1.15;
+  scene=new THREE.Scene();
+  scene.background=null;
+  camera=new THREE.PerspectiveCamera(34,viewer.clientWidth/Math.max(viewer.clientHeight,1),.1,1000);
+  camera.position.set(5.8,2.5,7.8);
+  scene.add(new THREE.HemisphereLight(0xdce8ff,0x252a33,2.1));
+  const key=new THREE.DirectionalLight(0xfff2df,3.2);key.position.set(5,8,6);scene.add(key);
+  const rim=new THREE.DirectionalLight(0x9bbcff,2.4);rim.position.set(-6,4,-5);scene.add(rim);
+  const fill=new THREE.DirectionalLight(0xffffff,1.2);fill.position.set(-4,2,5);scene.add(fill);
+  const floor=new THREE.Mesh(new THREE.PlaneGeometry(200,200),new THREE.MeshStandardMaterial({color:0x171c24,roughness:.82,metalness:.12}));
+  floor.rotation.x=-Math.PI/2;floor.position.y=-.02;scene.add(floor);
+  controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.dampingFactor=.06;controls.target.set(0,1,0);controls.minDistance=2.5;controls.maxDistance=18;controls.maxPolarAngle=Math.PI*.49;
+  const resize=()=>{if(!renderer)return;const w=viewer.clientWidth,h=viewer.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()};
+  new ResizeObserver(resize).observe(viewer);
+  const tick=()=>{requestAnimationFrame(tick);if(controls)controls.update();if(renderer&&scene&&camera)renderer.render(scene,camera)};
+  tick();
+  document.getElementById('modelFile3D').addEventListener('change',e=>{const file=e.target.files?.[0];if(file)loadModel(file)});
+  document.getElementById('reset3D').addEventListener('click',resetCamera);
+  setStatus('3D ENGINE READY · WAITING FOR W212 GLB');
+ }catch(err){setStatus('WEBGL НЕ ДОСТУПЕН · '+err.message);console.error(err)}
+}
+function resetCamera(){if(!camera||!controls)return;camera.position.set(5.8,2.5,7.8);controls.target.set(0,1,0);controls.update()}
+function classify(name){
+ const n=name.toLowerCase();
+ if(/wheel|rim|tire|tyre|disk|диск|колес/.test(n))return 'wheel';
+ if(/interior|seat|leather|dashboard|door.?panel|steer|carpet|салон|сиден|торпед|рул/.test(n))return 'interior';
+ if(/glass|window|windshield|screen|стекл/.test(n))return 'glass';
+ if(/body|paint|hood|bonnet|door|fender|bumper|roof|trunk| кузов|капот|двер|бампер|крыло/.test(n))return 'paint';
+ return 'other';
+}
+async function loadModel(file){
+ if(!renderer){setStatus('3D ENGINE NOT READY');return}
+ setStatus('LOADING MODEL…');
+ const url=URL.createObjectURL(file);
+ try{await loadModelUrl(url,file.name);URL.revokeObjectURL(url)}catch(err){URL.revokeObjectURL(url);setStatus('ОШИБКА ЗАГРУЗКИ GLB/GLTF');console.error(err);alert('Не удалось загрузить 3D-модель. Проверьте формат GLB/GLTF и текстуры.')}
+}
+async function loadModelUrl(url,label='mercedes-w212.glb'){
+ const loader=new GLTFLoader();
+ try{
+  const gltf=await loader.loadAsync(url);
+  if(root)scene.remove(root);
+  root=gltf.scene;scene.add(root);
+  root.updateMatrixWorld(true);
+  const box=new THREE.Box3().setFromObject(root),size=box.getSize(new THREE.Vector3()),center=box.getCenter(new THREE.Vector3());
+  root.position.sub(center);
+  const scale=4.8/Math.max(size.x,size.y,size.z);root.scale.setScalar(scale);
+  root.position.y=-(box.min.y-center.y)*scale;
+  parts={paint:[],wheel:[],interior:[],glass:[]};materials=[];
+  root.traverse(obj=>{
+   if(!obj.isMesh)return;
+   obj.castShadow=true;obj.receiveShadow=true;
+   const kind=classify(obj.name);
+   if(parts[kind])parts[kind].push(obj);
+   const mats=Array.isArray(obj.material)?obj.material:[obj.material];
+   mats.forEach(m=>{if(m){materials.push(m);if(kind==='paint'){m.metalness=Math.max(m.metalness||0,.55);m.roughness=Math.min(m.roughness||.4,.28)}}});
+  });
+  viewer.classList.add('loaded');
+  resetCamera();
+  const recognized=Object.entries(parts).map(([k,v])=>`${k}:${v.length}`).join(' · ');
+  setStatus('W212 3D LOADED · '+recognized);
+  applyConfig();
+  window.__ac3dModelInfo={file:label,meshes:Object.keys(parts).reduce((a,k)=>({...a,[k]:parts[k].map(o=>o.name)}),{})};
+ }catch(err){throw err}
+}
+function recolor(meshes,color,metalness=.65,roughness=.25){
+ meshes.forEach(obj=>{const mats=Array.isArray(obj.material)?obj.material:[obj.material];mats.forEach(m=>{if(m&&m.color){m.color.set(color);m.metalness=metalness;m.roughness=roughness;m.needsUpdate=true}})});
+}
+function applyConfig(){
+ const state=window.getAC3DConfig?.();if(!state||!root)return;
+ const c=state.config;
+ if(parts.paint.length)recolor(parts.paint,paintPalette[c.color]||paintPalette[0],.78,.22);
+ if(parts.interior.length)recolor(parts.interior,interiorPalette[c.interiorColor]||'#171819',.05,.72);
+ // Wheel meshes are retained as separate objects. Wheel design swapping requires actual wheel assets/meshes;
+ // do not fake a different spoke pattern by recoloring the original geometry.
+ setStatus(`W212 LIVE · кузов ${parts.paint.length?'связан':'не распознан'} · диски ${parts.wheel.length?'распознаны':'не распознаны'} · салон ${parts.interior.length?'распознан':'не распознан'}`);
+}
+window.updateAC3DConfig=applyConfig;
+window.setAC3DView=view=>{
+ currentView=view;
+ if(!camera||!controls||!root)return;
+ if(view==='interior'){
+  // Interior view is enabled only when the uploaded asset contains cabin geometry.
+  // Camera placement is a neutral inspection angle; exact cabin framing depends on model origin.
+  camera.position.set(0,1.25,1.1);controls.target.set(0,1.05,0);controls.update();
+ }else resetCamera();
+ applyConfig();
+};
+document.addEventListener('click',e=>{
+ if(e.target.closest('[data-color],[data-wheel],[data-intcolor],[data-material]'))setTimeout(applyConfig,0);
+});
+document.addEventListener('change',e=>{
+ if(['wheelRadius','trimSelect','steeringSelect','seatSelect','caliperSelect'].includes(e.target.id)||e.target.dataset.option!==undefined)setTimeout(applyConfig,0);
+});
+init();
+// If the model is committed to the GitHub repository, it loads automatically.
+fetch('./assets/models/mercedes-w212.glb',{method:'HEAD'}).then(r=>{if(r.ok)loadModelUrl('./assets/models/mercedes-w212.glb','assets/models/mercedes-w212.glb')}).catch(()=>{});
+</script>
+
+
+<script>
+(function(){
+ const input=document.getElementById('modelFile3D');
+ const trigger=document.getElementById('upload3D');
+ function openPicker(){
+   if(!input)return;
+   input.value='';
+   input.click();
+ }
+ if(trigger)trigger.addEventListener('click',openPicker);
+ if(input){
+   input.addEventListener('change',function(){
+     const f=input.files&&input.files[0];
+     if(!f)return;
+     const status=document.getElementById('threeStatus');
+     if(status)status.textContent='FILE SELECTED · '+f.name;
+     const viewer=document.getElementById('threeDViewer');
+     if(viewer&&!viewer.classList.contains('active'))viewer.classList.add('active');
+   });
+ }
+})();
+</script>
+
+</body>
+</html>
